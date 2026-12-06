@@ -1,0 +1,48 @@
+// 앱에서 쓰는 그림: 파일 이름(확장자 빼고) → require
+export const IMG = {
+  'bell': require('../assets/img/bell.png'),
+  'bowl': require('../assets/img/bowl.png'),
+  'bulb': require('../assets/img/bulb.png'),
+  'calendar': require('../assets/img/calendar.png'),
+  'chair': require('../assets/img/chair.png'),
+  'clock': require('../assets/img/clock.png'),
+  'crushedbox': require('../assets/img/crushedbox.png'),
+  'food_bibimbap': require('../assets/img/food_bibimbap.jpg'),
+  'food_burger': require('../assets/img/food_burger.jpg'),
+  'food_cafe': require('../assets/img/food_cafe.jpg'),
+  'food_chicken': require('../assets/img/food_chicken.jpg'),
+  'food_gimbap': require('../assets/img/food_gimbap.jpg'),
+  'food_jjajang': require('../assets/img/food_jjajang.jpg'),
+  'food_korean': require('../assets/img/food_korean.jpg'),
+  'food_snack': require('../assets/img/food_snack.jpg'),
+  'food_sushi': require('../assets/img/food_sushi.jpg'),
+  'food_western': require('../assets/img/food_western.jpg'),
+  'mappin': require('../assets/img/mappin.png'),
+  'megaphone': require('../assets/img/megaphone.png'),
+  'profile': require('../assets/img/profile.png'),
+  'receipt': require('../assets/img/receipt.png'),
+  'rider': require('../assets/img/rider.png'),
+  'snowflake': require('../assets/img/snowflake.png'),
+  'spirit_1_candle': require('../assets/img/spirit_1_candle.png'),
+  'spirit_2_lantern': require('../assets/img/spirit_2_lantern.png'),
+  'spirit_3_star': require('../assets/img/spirit_3_star.png'),
+  'spirit_4_moon': require('../assets/img/spirit_4_moon.png'),
+  'spirit_5_sun': require('../assets/img/spirit_5_sun.png'),
+  'spirit_5_sun_body': require('../assets/img/spirit_5_sun_body.png'),
+  'spirit_6_galaxy': require('../assets/img/spirit_6_galaxy.png'),
+  'spirit_6_galaxy_body': require('../assets/img/spirit_6_galaxy_body.png'),
+  'spray': require('../assets/img/spray.png'),
+  'store': require('../assets/img/store.png'),
+  'thumbdown': require('../assets/img/thumbdown.png'),
+  'tier_1_silver': require('../assets/img/tier_1_silver.png'),
+  'tier_2_gold': require('../assets/img/tier_2_gold.png'),
+  'tier_3_emerald': require('../assets/img/tier_3_emerald.png'),
+  'tier_4_diamond': require('../assets/img/tier_4_diamond.png'),
+  'tier_5_challenger': require('../assets/img/tier_5_challenger.png'),
+  'wallet': require('../assets/img/wallet.png'),
+};
+
+export const SPIRIT_FILES = ['spirit_1_candle', 'spirit_2_lantern', 'spirit_3_star', 'spirit_4_moon', 'spirit_5_sun', 'spirit_6_galaxy'];
+export const TIER_FILES = ['tier_1_silver', 'tier_2_gold', 'tier_3_emerald', 'tier_4_diamond', 'tier_5_challenger'];
+// 배지 그림의 가로/세로 비율 (높이를 맞추고 날개만큼 넓어진다)
+export const TIER_RATIO = [0.874, 1.455, 1.68, 1.928, 2.212];
